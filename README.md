@@ -4,9 +4,9 @@
 ![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 
-**CMDNotepad** es un emulador híbrido de consola de comandos desarrollado en **Java (Java SE)** utilizando componentes gráficos de **Swing** y gestionado mediante **Apache Maven**. 
+**CMDNotepad** es un emulador de consola de comandos desarrollado en **Java (Java SE)** utilizando componentes gráficos de **Swing** y gestionado mediante **Apache Maven**. 
 
-A diferencia de un simulador de texto estático, el proyecto funciona como un **intermediario activo (*wrapper*)** que levanta un proceso real de `cmd.exe` en el sistema operativo, redirige las instrucciones del usuario e intercepta los flujos de datos asíncronos para mostrarlos dinámicamente en una interfaz unificada.
+A diferencia de un simulador de texto estático, el proyecto funciona como un **intermediario** que levanta un proceso real de `cmd.exe` en el sistema operativo, redirige las instrucciones del usuario e intercepta los flujos de datos para mostrarlos dinámicamente en una interfaz unificada.
 
 ---
 
